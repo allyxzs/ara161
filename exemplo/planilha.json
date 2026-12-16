@@ -1,0 +1,1 @@
+{"celulas": {"A1": "Moradia", "B1": "1500", "A2": "Mercado", "B2": "820", "A3": "Transporte", "B3": "340", "A4": "Lazer", "B4": "260", "A5": "Total", "B5": "=SOMA(B1:B4)", "A6": "Média", "B6": "=MÉDIA(B1:B4)", "A7": "Maior gasto", "B7": "=MAX(B1:B4)"}}
